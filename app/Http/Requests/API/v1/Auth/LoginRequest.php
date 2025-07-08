@@ -3,12 +3,9 @@
 namespace App\Http\Requests\API\v1\Auth;
 
 use Illuminate\Foundation\Http\FormRequest;
-use App\HTTP\Requests\CustomFailedValidationHandler;
 
 class LoginRequest extends FormRequest
 {
-    use CustomFailedValidationHandler;
-    
     /**
      * Determine if the user is authorized to make this request.
      */
