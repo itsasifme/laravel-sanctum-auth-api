@@ -1,6 +1,21 @@
 <div align="center">
-  <h1>Laravel 12 API Auth System with Sanctum 🔑</h1>
+
+# laravel-sanctum-auth-api
+
+Laravel 12 REST API built with Sanctum tokens, with roles, Docker setup and PHPUnit tests.
+
+[![Tests](https://github.com/itsasifme/laravel-sanctum-auth-api/actions/workflows/phpunit.yml/badge.svg)](https://github.com/itsasifme/laravel-sanctum-auth-api/actions/workflows/phpunit.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![Sanctum](https://img.shields.io/badge/Sanctum-4-FF2D20?logo=laravel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Static analysis: Larastan](https://img.shields.io/badge/static%20analysis-Larastan-2A5EA7)
+![Code style: PHP-CS-Fixer](https://img.shields.io/badge/code%20style-PHP--CS--Fixer-4F5D95)
+
 </div>
+
+---
 
 This project is a robust API system built on **Laravel 12** that uses **Laravel Sanctum** for token-based authentication. It follows a monorepo folder structure 📂 and includes a comprehensive Docker setup 🐳 for **local (dev)**, **staging**, and **production** environments. The codebase is held to the highest standards, with **100% PSR-12** compliance ✅ and **100% test coverage** ✅ using PHPUnit 🧪.
 
