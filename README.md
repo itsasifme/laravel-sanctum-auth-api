@@ -167,7 +167,17 @@ These routes require both a valid token and a specific role.
   - Docker and Docker Compose 🐳
   - Git 🐙
 
-### 🛠️ Installation Steps
+### ⚡ Quick Setup
+
+```bash
+git clone https://github.com/itsasifme/laravel-sanctum-auth-api.git
+cd laravel-sanctum-auth-api
+./setup.sh
+```
+
+The script starts the local containers, waits for them, then runs the migrations and seeders. On Windows, run it from Git Bash.
+
+### 🛠️ Installation Steps (by hand)
 
 1.  **Clone the repository:**
 
